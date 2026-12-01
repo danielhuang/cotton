@@ -1,3 +1,3 @@
-FROM rust@sha256:fb328f0f58becb23ba1719940a2c94ece8b0b48afa837d05b79ef64bc1e18f6e
+FROM rust@sha256:a089a104fd16213868771886c1975112d67643045402da01cdce676090f1bd44
 RUN rustup component add clippy
 RUN rustup component add rustfmt
